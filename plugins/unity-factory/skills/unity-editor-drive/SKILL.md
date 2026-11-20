@@ -26,6 +26,7 @@ Scenes, prefabs and assets are changed **in the running Editor**, through the `u
 - Moving or renaming assets: `AssetDatabase.MoveAsset`, which keeps GUIDs. Outside the Editor, move each file **with its `.meta`**; a case-only rename on Windows needs two steps through a temporary name.
 - Save the scene after every change: `EditorSceneManager.MarkSceneDirty` + `SaveScene`.
 - In helper code, a Unity object's "missing" check must use `!= null`, not `??` or `?.` (Unity overrides `==`, the C# operators bypass it).
+- **Load an asset right before you assign it.** Creating or importing other assets later in the same script (clips, controllers, prefabs, atlases) can reload earlier assets as new objects; references to the old objects are then saved as `{fileID: 0}` and TMP texts fall back to LiberationSans. Load the asset with `LoadAssetAtPath` immediately before wiring it, or wire references in a separate script, and grep the saved scene for `{fileID: 0}` on fields that must be set.
 
 ## Play-mode verification loop
 
