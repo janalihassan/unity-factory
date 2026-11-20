@@ -1,0 +1,13 @@
+{
+  "name": "janalihassan",
+  "owner": {
+    "name": "Jan Ali Hassan"
+  },
+  "plugins": [
+    {
+      "name": "unity-factory",
+      "source": "./plugins/unity-factory",
+      "description": "Spec, plan, build, review, ship and learn for Unity projects, with approval gates, platform profiles and the Unity standards."
+    }
+  ]
+}

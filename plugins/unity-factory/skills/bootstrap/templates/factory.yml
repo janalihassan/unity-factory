@@ -1,0 +1,16 @@
+# Unity Factory: who approves in this repo.
+# Changes to this file take effect once they are merged into dev.
+
+# Approve specs (spec-approved), plans (plan-approved) and overrides for this project.
+tech_leads:
+  - <github-username>
+
+# Step in when a tech lead is away, or is the author of an override. Optional.
+backup_approvers: []
+
+# Fallback approvers can always approve too: the org's admins for an organisation repo,
+# the owner for a personal repo.
+
+# What the code gate locks on a feat/<issue>-<slug> branch until the issue has spec-approved
+# and plan-approved. Unity projects gate Assets/; ProjectSettings, docs and config stay open.
+gated_paths: [Assets/**]

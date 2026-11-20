@@ -1,0 +1,19 @@
+# Keep files exactly as Unity writes them (no line-ending conversion)
+* -text
+
+*.png binary
+*.jpg binary
+*.jpeg binary
+*.psd binary
+*.tga binary
+*.exr binary
+*.fbx binary
+*.blend binary
+*.obj binary
+*.wav binary
+*.mp3 binary
+*.ogg binary
+*.ttf binary
+*.otf binary
+*.apk binary
+*.aab binary

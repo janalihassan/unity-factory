@@ -1,0 +1,16 @@
+{
+  "name": "unity-factory",
+  "displayName": "Unity Factory",
+  "version": "1.0.0",
+  "description": "Spec, plan, build, review, ship and learn stages for Unity projects, with approval gates, guard hooks, the project bootstrap, platform optimisation profiles and the Unity coding standards.",
+  "author": {
+    "name": "Jan Ali Hassan"
+  },
+  "repository": "https://github.com/janalihassan/unity-factory",
+  "keywords": [
+    "unity",
+    "factory",
+    "workflow",
+    "gamedev"
+  ]
+}
